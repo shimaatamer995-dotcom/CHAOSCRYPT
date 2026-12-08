@@ -1,0 +1,13 @@
+{
+  "python": "3.13.3",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "numpy": "2.5.4",
+  "opencv": "5.0.0",
+  "cryptography": "50.0.2",
+  "pandas": "3.1.0",
+  "trials_per_image": 5,
+  "timing": "time.perf_counter, 1 warm-up run",
+  "memory": "tracemalloc peak (Python/NumPy allocations)",
+  "images": "deterministic synthetic set (seeded)"
+}

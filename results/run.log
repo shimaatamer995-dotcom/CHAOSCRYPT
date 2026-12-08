@@ -1,0 +1,20 @@
+[   0%] Chaos on synthetic_texture_256
+[   8%] AES-256-GCM on synthetic_texture_256
+[  17%] Chaos on synthetic_texture_512
+[  25%] AES-256-GCM on synthetic_texture_512
+[  33%] Chaos on synthetic_texture_1024
+[  42%] AES-256-GCM on synthetic_texture_1024
+[  50%] Chaos on synthetic_shapes_256
+[  58%] AES-256-GCM on synthetic_shapes_256
+[  67%] Chaos on synthetic_shapes_512
+[  75%] AES-256-GCM on synthetic_shapes_512
+[  83%] Chaos on synthetic_shapes_1024
+[  92%] AES-256-GCM on synthetic_shapes_1024
+[ 100%] Finished
+        size    algorithm  enc_time_mean  dec_time_mean  throughput_enc_mb_s  throughput_dec_mb_s  cipher_bytes  entropy_cipher    corr_h    corr_v    corr_d       npcr          uaci    ks_npcr  peak_mem_mb  images
+0  1024x1024  AES-256-GCM       0.001086       0.000973          2764.273879          3091.686684     3145769.0        7.999942 -0.010798 -0.018051 -0.000158   0.000032  1.246633e-07  99.605544     6.000328       2
+1  1024x1024        Chaos       1.747817       1.691247             1.751368             1.795044     3145766.0        7.999940 -0.015814 -0.002065 -0.008008  99.833949  2.609529e+01  99.513245   264.000581       2
+2    256x256  AES-256-GCM       0.000067       0.000057          3225.288637          3468.162975      196649.0        7.999167 -0.016797  0.000333 -0.005968   0.000509  1.994613e-06  99.600474     0.375328       2
+3    256x256        Chaos       0.080442       0.080623             2.342037             2.335979      196646.0        7.998951  0.002986 -0.000430 -0.004162  99.791294  3.161564e+01  99.507650    16.500581       2
+4    512x512  AES-256-GCM       0.000313       0.000223          2501.522220          3406.539087      786473.0        7.999764 -0.001646  0.008388 -0.015292   0.000127  4.986532e-07  99.604988     1.500328       2
+5    512x512        Chaos       0.378957       0.332191             1.996256             2.260007      786470.0        7.999774  0.005082  0.009305 -0.014438  99.825923  3.372059e+01  99.512831    66.000581       2
